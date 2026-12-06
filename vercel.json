@@ -2,6 +2,17 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ahir-portfolio.vercel.app"
+        }
+      ],
+      "destination": "https://www.ahirrr.in/",
+      "permanent": true
+    },
+    {
       "source": "/Ahir_Sarkar_Resume.pdf",
       "has": [
         {
