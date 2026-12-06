@@ -1,10 +1,10 @@
 # DevOps Portfolio Site
 
+**This portfolio is retired.** Visit [Ahir Sarkar’s current portfolio](https://www.ahirrr.in/).
+
 A fast, data-driven static portfolio website featuring a striking "Cyber-Editorial" aesthetic—pairing elegant serif typography with high-contrast, technical accents. Designed specifically for developers who want a premium, magazine-quality web presence without sacrificing speed or simplicity.
 
 Built with **plain HTML5, CSS3, and Vanilla JavaScript**. Zero build steps, zero node modules (except a CDN link for parsing YAML), and ready to deploy instantly.
-
-🔗 **Live:** [wolf1276.github.io](https://wolf1276.github.io/)
 
 ---
 
